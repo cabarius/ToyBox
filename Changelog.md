@@ -1,3 +1,10 @@
+### ToyBox Rogue - Ver 2.0.21 (built for 1.7.0.xyz)
+* (***ADDB***) ChangeParty now enabled for unnamed new GameMode
+* (***ADDB***) ObjectHighlightToggle now disabled for unnamed new GameMode
+* (***ADDB***) Fix "Always Hit" now working for a redirect too
+* (***ADDB***) Fix EquipmentChangeDurignCombat for new update
+* (***ADDB***) Fix Change Stats for new update (Owlcat ._.)
+
 ### ToyBox Rogue - Ver 2.0.20 (built for 1.6.1.511)
 * (***ADDB***) Adjust pipeline to strip languages from nexus builds to not have to use Nexus AI Generated tag.
 

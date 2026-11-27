@@ -74,7 +74,7 @@ public partial class UnitModifyStatsFeature : FeatureWithPatch, INeedContextFeat
                         if (m_Divider.Contains(stat)) {
                             Div.DrawDiv();
                         }
-                        var modifiableValue = unit.Stats.GetStat(stat, true);
+                        var modifiableValue = unit.Stats.GetStatRaw(stat, true);
                         var baseValue = 0;
                         var modifiedValue = 0;
                         if (modifiableValue != null) {

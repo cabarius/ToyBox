@@ -37,7 +37,7 @@ public partial class EquipmentChangeDuringCombatFeature : FeatureWithPatch {
         }
         yield return AccessTools.Method(typeof(InventoryDollVM), nameof(InventoryDollVM.ChooseSlotToItem));
         yield return typeof(InventoryDollVM).GetNestedTypes(BindingFlags.NonPublic | BindingFlags.Instance).SelectMany(t => t.GetMethods(BindingFlags.NonPublic | BindingFlags.Instance)).First(m => m.Name.Contains("TryInsertItem"));
-        yield return AccessTools.Method(typeof(ItemSlot), nameof(ItemSlot.IsPossibleInsertItems));
+        yield return AccessTools.Method(typeof(ItemSlot), nameof(ItemSlot.IsInsertAllowedInTurnBased));
         yield return AccessTools.Method(typeof(ItemSlot), nameof(ItemSlot.IsPossibleRemoveItems));
         yield return AccessTools.Method(typeof(ArmorSlot), nameof(ArmorSlot.IsItemSupported));
         yield return AccessTools.Method(typeof(ArmorSlot), nameof(ArmorSlot.CanRemoveItem));

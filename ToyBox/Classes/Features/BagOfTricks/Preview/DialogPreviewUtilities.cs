@@ -2,8 +2,10 @@
 using Kingmaker.Designers.EventConditionActionSystem.Conditions;
 using Kingmaker.DialogSystem.Blueprints;
 using Kingmaker.ElementsSystem;
+using Kingmaker.ElementsSystem.ContextData;
 using Kingmaker.UI.Common;
 using Kingmaker.UnitLogic.Alignments;
+using Kingmaker.Utility.StatefulRandom;
 
 namespace ToyBox.Features.BagOfTricks.Preview;
 
@@ -11,6 +13,7 @@ public static partial class DialogPreviewUtilities {
     internal const string Indent = "        ";
     private const int m_MaxDepth = 20;
     private static List<(BlueprintCueBase?, int, GameAction[]?, SoulMarkShift?, SoulMarkShift?)> CollateAnswerData(BlueprintAnswer answer, out bool isRecursive) {
+        using var randomContext = ContextData<DisableStatefulRandomContext>.Request();
         var cueResults = new List<(BlueprintCueBase?, int, GameAction[]?, SoulMarkShift?, SoulMarkShift?)>();
         var toCheck = new Queue<(BlueprintCueBase, int)>();
         isRecursive = false;

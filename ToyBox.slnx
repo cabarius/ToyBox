@@ -5,6 +5,7 @@
     <File Path="Credits.md" />
     <File Path="ReadMe.md" />
     <File Path="ToyBox/Info.json" />
+    <File Path="ToyBox/ModDetails/Incompatibilities.json" />
     <File Path="ToyBox/Repository.json" />
   </Folder>
   <Project Path="ToyBox/ToyBox.csproj" />

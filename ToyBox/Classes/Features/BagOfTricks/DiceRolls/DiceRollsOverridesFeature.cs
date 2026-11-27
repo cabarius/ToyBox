@@ -148,6 +148,7 @@ public partial class DiceRollsOverridesFeature : FeatureWithPatch {
         if (ToyBoxUnitHelper.IsOfSelectedType(__instance.InitiatorUnit, Settings.DiceRollsAllAttacksHit) && __instance.Result != AttackResult.Hit && __instance.Result != AttackResult.CoverHit && __instance.Result != AttackResult.RighteousFury) {
             __instance.Result = AttackResult.Hit;
             __instance.ResultIsHit = true;
+            __instance.ResultAttackRedirectionRule = null;
         }
         if (ToyBoxUnitHelper.IsOfSelectedType(__instance.InitiatorUnit, Settings.DiceRollsAllAttacksCrit) && !__instance.ShouldHaveBeenRighteousFury) {
             __instance.ResultIsRighteousFury = true;

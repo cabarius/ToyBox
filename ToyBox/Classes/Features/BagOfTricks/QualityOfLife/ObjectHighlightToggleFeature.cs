@@ -41,7 +41,7 @@ public partial class ObjectHighlightToggleFeature : FeatureWithPatch, IGameModeH
             return "ToyBox.Features.BagOfTricks.QualityOfLife.ObjectHighlightToggleFeature";
         }
     }
-    private static readonly HashSet<GameModeType> m_TurnOffWhen = [GameModeType.Dialog, GameModeType.Cutscene, GameModeType.CutsceneGlobalMap];
+    private static readonly HashSet<GameModeType> m_TurnOffWhen = [GameModeType.Dialog, GameModeType.Cutscene, GameModeType.CutsceneGlobalMap, GameModeType.CutsceneProcessionalMap];
     private static bool m_WasTurnedOffBefore = false;
     private static bool m_WasTurnedOff = false;
     private static bool m_JustChangedViaBinding = false;
