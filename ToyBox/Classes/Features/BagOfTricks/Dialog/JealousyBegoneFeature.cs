@@ -42,7 +42,12 @@ public partial class JealousyBegoneFeature : FeatureWithPatch {
         // Kibellah romance after coming back (Mar)
         { "7d30413d5b7a426aa891b1e282792134", false }, { "2b989a9de0f04c2c848269294a0a4452", false },
         // Kibellah romance after coming back (Yrl)
-        { "c409b0626cce411ab6720916f310d9f2", false }, { "efc090e2c9794fac855be6c597637bda", false }
+        { "c409b0626cce411ab6720916f310d9f2", false }, { "efc090e2c9794fac855be6c597637bda", false },
+        // Stella (DLC4) AZ_AegisReveal Cue_0042: RomanceCount >= 1 -> end every other romance or give her up
+        { "9135c36c6c42477ba145f572f4117673", false },
+        // Solomorne (DLC2) "you might break someone's heart" prompts; ends every other romance
+        { "7faa974a8577494a891980da0dfabfa0", false }, // Arbites_CompanionDialogue Cue_115
+        { "5a8492541c8146dd96c8d525fc89f5eb", false }  // BS_Outcome_dialogue Cue_15
     };
     private static readonly Dictionary<string, bool> m_FlagInRangeOverrides = new() {
         // RomanceCount Flag, as conditioned in Jealousy_event Blueprint, Activated by Jealousy_preparation

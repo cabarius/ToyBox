@@ -1,4 +1,9 @@
-### ToyBox Rogue - Ver 2.0.21 (built for 1.7.0.xyz)
+### ToyBox Rogue - Ver 2.0.22 (built for 1.7.0.2049)
+* (***ADDB***) Jealousy Begone now also covers Stella's romance
+* (***ADDB***) Jealousy Begone now also covers Solomorne's
+* (***ADDB***) Remote Companion Dialog no longer treats party members as "elsewhere" (e.g. in-party companions reacting as if they had been on the ship)
+
+### ToyBox Rogue - Ver 2.0.21 (built for 1.7.0.2049)
 * (***ADDB***) ChangeParty now enabled for unnamed new GameMode
 * (***ADDB***) ObjectHighlightToggle now disabled for unnamed new GameMode
 * (***ADDB***) Fix "Always Hit" now working for a redirect too

@@ -53,9 +53,10 @@ public partial class RemoteCompanionDialogFeature : FeatureWithPatch {
         if (__instance.Not) {
             return;
         }
-        // We don't want to match when the game only checks for Ex companions since this is basically a check for companions which left the party then
-        // Example is 6aeb6812dcc1464a9b087786556c9b18 which checks whether Pascal left as a companion. Really weird design from Owlcat right there.
-        if (__instance.MatchWhenEx && !__instance.MatchWhenActive && !__instance.MatchWhenDetached && !__instance.MatchWhenRemote) {
+        // Checks that exclude active party members ask "is the companion somewhere else", not "is the companion here".
+        // Forcing those true would e.g. make in-party companions react as if they had been on the ship, or offer "what are you doing here?" answers.
+        // e.g. 6aeb6812dcc1464a9b087786556c9b18, which checks whether Pascal left as a companion.
+        if (!__instance.MatchWhenActive) {
             return;
         }
         var owner = __instance.Owner;
