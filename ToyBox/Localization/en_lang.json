@@ -3748,7 +3748,11 @@
     "Translated": null
   },
   "ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText": {
-    "Original": "This mod will automatically conntect to the internet for various tasks. Here are the respective options (in the future found in the Settings tab).",
+    "Original": "This mod can attempt to connect to the internet for an automated version check. This can be turned off here or in the Mod Settings later.",
+    "Translated": null
+  },
+  "ToyBox_Main_m_ImportFromToyBox1LocalizedText": {
+    "Original": "ToyBox 1 Users can import their Settings here.",
     "Translated": null
   },
   "ToyBox_Main_m_IUnderstandLocalizedText": {

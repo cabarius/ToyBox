@@ -3748,8 +3748,12 @@
     "Translated": "Что-то пошло ужасно не так, и вы открыли интерфейс до завершения инициализации ToyBox. Сообщите автору мода!"
   },
   "ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText": {
-    "Original": "This mod will automatically conntect to the internet for various tasks. Here are the respective options (in the future found in the Settings tab).",
-    "Translated": "Этот мод будет автоматически подключаться к интернету для различных задач. Вот соответствующие опции (в будущем будут во вкладке Настройки)."
+    "Original": "This mod can attempt to connect to the internet for an automated version check. This can be turned off here or in the Mod Settings later.",
+    "Translated": "Этот мод может подключаться к интернету для автоматической проверки версии. Это можно отключить здесь или позже в настройках мода."
+  },
+  "ToyBox_Main_m_ImportFromToyBox1LocalizedText": {
+    "Original": "ToyBox 1 Users can import their Settings here.",
+    "Translated": "Пользователи ToyBox 1 могут импортировать здесь свои настройки."
   },
   "ToyBox_Main_m_IUnderstandLocalizedText": {
     "Original": "I understand",

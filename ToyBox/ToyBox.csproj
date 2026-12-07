@@ -6,7 +6,7 @@
 		<Description>ToyBox</Description>
 		<AppDesignerFolder>Properties</AppDesignerFolder>
 		<OutputType>Library</OutputType>
-		<Version>2.0.22</Version>
+		<Version>2.0.23</Version>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<LangVersion>preview</LangVersion>
 		<Nullable>enable</Nullable>
@@ -50,7 +50,7 @@
 		<Reference Include="System.IO.Compression" Private="false" />
 	</ItemGroup>
 	<ItemGroup>
-		<None Include="Info.json" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="ModDetails\Info.json" Link="Info.json" CopyToOutputDirectory="PreserveNewest" />
 		<LocalizationFiles Include="Localization\*.*" />
 	</ItemGroup>
 	<Target Name="Deploy" AfterTargets="Build">

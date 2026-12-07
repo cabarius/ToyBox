@@ -3748,8 +3748,12 @@
     "Translated": "发生严重错误：ToyBox 尚未完成初始化，你却不知为何打开了界面。请向 MOD 作者报告！"
   },
   "ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText": {
-    "Original": "This mod will automatically conntect to the internet for various tasks. Here are the respective options (in the future found in the Settings tab).",
-    "Translated": "本 MOD 会为执行多项任务自动连接互联网。相关选项如下（以后可在“设置”页中找到）。"
+    "Original": "This mod can attempt to connect to the internet for an automated version check. This can be turned off here or in the Mod Settings later.",
+    "Translated": "本 MOD 可能会连接互联网以自动检查版本。可以在此处或之后在 MOD 设置中关闭此功能。"
+  },
+  "ToyBox_Main_m_ImportFromToyBox1LocalizedText": {
+    "Original": "ToyBox 1 Users can import their Settings here.",
+    "Translated": "ToyBox 1 用户可在此导入其设置。"
   },
   "ToyBox_Main_m_IUnderstandLocalizedText": {
     "Original": "I understand",

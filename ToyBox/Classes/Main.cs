@@ -1,3 +1,4 @@
+using Kingmaker;
 using System.Collections.Concurrent;
 using System.Diagnostics;
 using ToyBox.Features.SettingsFeatures.UpdateAndIntegrity;
@@ -50,13 +51,15 @@ public static partial class Main {
                 ModEntry.OnGUI = _ => UpdaterFeature.UpdaterGUI();
                 return true;
             }
-
             if (!IsInRestrictedMode && Settings.EnableVersionCompatibilityCheck) {
                 _ = Task.Run(() => {
                     var versionTimer = Stopwatch.StartNew();
                     VersionChecker.IsGameVersionSupported();
                     Debug($"Finished Version Compatibility Check in: {versionTimer.ElapsedMilliseconds}ms (Threaded)");
                 });
+            }
+            if (IsInRestrictedMode) {
+                _ = HarmonyInstance.Patch(AccessTools.Method(typeof(GameMainMenu), nameof(GameMainMenu.Awake)), postfix: new(AccessTools.Method(typeof(Main), nameof(GameMainMenu_Awake_Postfix))));
             }
 
             var sw2 = Stopwatch.StartNew();
@@ -115,6 +118,12 @@ public static partial class Main {
 
         m_VisibleFeatureTabs = [.. m_FeatureTabs.Where(tab => !tab.IsHiddenFromUI)];
     }
+    private static void GameMainMenu_Awake_Postfix() {
+        if (IsInRestrictedMode) {
+            ToggleModWindow(true);
+            UnityModManager.UI.Instance.TryShowModSettingsUI(UnityModManager.ModEntries.IndexOf(ModEntry));
+        }
+    }
     private static bool OnUnload(UnityModManager.ModEntry modEntry) {
         foreach (var tab in m_FeatureTabs) {
             tab.DisposeAll();
@@ -167,11 +176,12 @@ public static partial class Main {
             Space(10);
 
             if (IsInRestrictedMode) {
-                UI.Label(m_ThisModWillAutomaticallyConntectLocalizedText.Green().Bold());
+                UI.Label(m_ThisModWillAutomaticallyConntectLocalizedText.Green());
                 Feature.GetInstance<VersionCompatabilityFeature>().OnGui();
                 Space(10);
                 Div.DrawDiv();
                 Space(10);
+                UI.Label(m_ImportFromToyBox1LocalizedText.Orange());
                 Feature.GetInstance<TB1SettingsImporterFeature>().OnGui();
                 Space(10);
                 Div.DrawDiv();
@@ -234,8 +244,10 @@ public static partial class Main {
 
     [LocalizedString("ToyBox_Main_SomethingWentHorriblyWrongAndYou", "Something went horribly wrong and you've somehow opened the UI before ToyBox finished initialization. Please report this to the mod author!")]
     private static partial string m_SomethingWentHorriblyWrongAndYou { get; }
-    [LocalizedString("ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText", "This mod will automatically conntect to the internet for various tasks. Here are the respective options (in the future found in the Settings tab).")]
+    [LocalizedString("ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText", "This mod can attempt to connect to the internet for an automated version check. This can be turned off here or in the Mod Settings later.")]
     private static partial string m_ThisModWillAutomaticallyConntectLocalizedText { get; }
+    [LocalizedString("ToyBox_Main_m_ImportFromToyBox1LocalizedText", "ToyBox 1 Users can import their Settings here.")]
+    private static partial string m_ImportFromToyBox1LocalizedText { get; }
     [LocalizedString("ToyBox_Main_m_IUnderstandLocalizedText", "I understand")]
     private static partial string m_IUnderstandLocalizedText { get; }
     [LocalizedString("ToyBox_Main_m_YouNeedToClearTheException_LocalizedText", "You need to clear the exception!")]

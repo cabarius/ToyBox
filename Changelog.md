@@ -1,3 +1,7 @@
+### ToyBox Rogue - Ver 2.0.23 (built for 1.7.0.2049)
+* (***ADDB***) Recompile; Some TB2 upgrade shenanigans.
+* (***ADDB***) Make first start window a little better; have it force pop on start.
+
 ### ToyBox Rogue - Ver 2.0.22 (built for 1.7.0.2049)
 * (***ADDB***) Jealousy Begone now also covers Stella's romance
 * (***ADDB***) Jealousy Begone now also covers Solomorne's

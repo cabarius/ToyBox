@@ -35,7 +35,7 @@ jobs:
         artifacts: ${{ env.zipFilePath }}\*.zip
         name: ${{ env.ZipFile }} built for Rogue Trader ${{ env.gameVersionNum }}${{ env.gameVersionSuffix }}
         body: ${{ github.event.head_commit.message }}
-        prerelease: true
+        prerelease: false
 
     - name: Extract Version from zipFile
       shell: pwsh
@@ -57,13 +57,13 @@ jobs:
       uses: Nexus-Mods/upload-action@v1.0.0-beta.10
       with:
         api_key: ${{ secrets.NEXUSMODS_API_KEY }}
-        file_id: 7679994
+        file_id: 18301
         filename: ${{ env.NEXUS_ZIP }}
         version: ${{ env.MOD_VERSION }}
-        display_name: ToyBox 2.0 Beta
+        display_name: ToyBox
         description: |-
-          ToyBox 2.0 is a complete rewrite.
+          ToyBox 2.0 is a complete rewrite of ToyBox 1.
           Settings don't map 1:1. On first game start the mod will ask you if you want to import your previous settings on a best effort basis. Restart your game after the settings-import to prevent any issues.
         mod_id: 23141283790849
-        update_mod_version: false
+        update_mod_version: true
         changelog: ${{ github.event.head_commit.message }}

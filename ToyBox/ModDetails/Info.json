@@ -2,11 +2,11 @@
   "Id": "0ToyBox0",
   "DisplayName": "ToyBox",
   "Author": "Narria, ADDB",
-  "Version": "2.0.22",
+  "Version": "2.0.23",
   "ManagerVersion": "0.25.0",
   "Requirements": [],
   "AssemblyName": "ToyBox.dll",
   "EntryMethod": "ToyBox.Main.Load",
   "HomePage": "https://github.com/xADDBx/ToyBox-RogueTrader",
-  "Repository": "https://raw.githubusercontent.com/xADDBx/ToyBox-RogueTrader/main/ToyBox/Repository.json"
+  "Repository": "https://raw.githubusercontent.com/xADDBx/ToyBox-RogueTrader/main/ToyBox/ModDetails/Repository.json"
 }

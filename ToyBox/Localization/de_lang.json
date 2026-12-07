@@ -3748,8 +3748,12 @@
     "Translated": "Ein schwerwiegender Fehler ist aufgetreten: Die Oberfläche wurde geöffnet, bevor ToyBox vollständig initialisiert war. Bitte melde dies dem Mod-Autor!"
   },
   "ToyBox_Main_m_ThisModWillAutomaticallyConntectLocalizedText": {
-    "Original": "This mod will automatically conntect to the internet for various tasks. Here are the respective options (in the future found in the Settings tab).",
-    "Translated": "Diese Mod verbindet sich für verschiedene Aufgaben automatisch mit dem Internet. Hier findest du die entsprechenden Optionen (später im Reiter „Einstellungen“)."
+    "Original": "This mod can attempt to connect to the internet for an automated version check. This can be turned off here or in the Mod Settings later.",
+    "Translated": "Diese Mod kann für eine automatische Versionsprüfung eine Verbindung zum Internet herstellen. Das lässt sich hier oder später in den Mod-Einstellungen deaktivieren."
+  },
+  "ToyBox_Main_m_ImportFromToyBox1LocalizedText": {
+    "Original": "ToyBox 1 Users can import their Settings here.",
+    "Translated": "ToyBox-1-Nutzer können hier ihre Einstellungen importieren."
   },
   "ToyBox_Main_m_IUnderstandLocalizedText": {
     "Original": "I understand",
